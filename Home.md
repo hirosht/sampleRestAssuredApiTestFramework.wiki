@@ -1,2 +1,2 @@
-Welcome to the sampleRestAssuredApiTestFramework wiki!
-A basic get and post-call is created with RestAssured
+Welcome to the RestAssuredApiTestFramework with Junit !
+Example as on https://automationintesting.com/restassured/lessons/setup/
